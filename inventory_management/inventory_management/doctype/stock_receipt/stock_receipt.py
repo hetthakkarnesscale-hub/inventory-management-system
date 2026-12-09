@@ -34,7 +34,11 @@ class StockReceipt(Document):
 
 		if not warehouse.is_active:
 			frappe.throw("Selected Warehouse is inactive.")
-
+	
+	def before_submit(self):
+		frappe.throw("Stock Receipt is deprecated. "
+			"Please use Stock Transaction instead.")
+			
 	def on_submit(self):
 		self.create_ledger_entry(flt(self.qty))
 

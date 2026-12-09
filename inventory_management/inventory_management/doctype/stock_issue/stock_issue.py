@@ -65,6 +65,11 @@ class StockIssue(Document):
 
         return flt(result[0][0])
 
+    def before_submit(self):
+        frappe.throw(
+        "Stock Issue is deprecated. "
+        "Please use Stock Transaction instead.")
+
     def on_submit(self):
         self.create_ledger_entry(-flt(self.qty))
 
