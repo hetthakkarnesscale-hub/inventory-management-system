@@ -14,7 +14,7 @@
    "label": "Item-wise Stock"
   }
  ],
- "content": "[{\"id\":\"tQaYEzcFWB\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Welcome to the Inventory Management workspace</span>\",\"col\":12}},{\"id\":\"XjkMGd5AxS\",\"type\":\"card\",\"data\":{\"card_name\":\"Item\",\"col\":4}},{\"id\":\"vdvIKPNuV4\",\"type\":\"card\",\"data\":{\"card_name\":\"Warehouse\",\"col\":4}},{\"id\":\"NAHfa7C66y\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"New Item\",\"col\":3}},{\"id\":\"oKjC64u9RR\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"New Warehouse\",\"col\":3}},{\"id\":\"yWTwHF-In_\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Items\",\"col\":4}},{\"id\":\"3yP55-vcvi\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Warehouse\",\"col\":4}},{\"id\":\"kCflsiEpGj\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Stock Receipts\",\"col\":4}},{\"id\":\"AWSKSuXc4s\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Stock Issues\",\"col\":4}},{\"id\":\"kxRe3jVxZA\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Current Stock\",\"col\":4}},{\"id\":\"y-b2w7j43Z\",\"type\":\"card\",\"data\":{\"card_name\":\"Transactions\",\"col\":4}},{\"id\":\"X-mfgCfrif\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"New Stock Receipt\",\"col\":3}},{\"id\":\"gtVNnWas2T\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"New Stock Issue\",\"col\":3}},{\"id\":\"4aRH882hsm\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"New Stock Transfer\",\"col\":3}},{\"id\":\"xeIlOT7FKo\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Stock by Warehouse\",\"col\":12}},{\"id\":\"ZKssOyJIoN\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Stock Movement Over Time\",\"col\":12}},{\"id\":\"cYNlVocQLZ\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Item-wise Stock\",\"col\":12}}]",
+ "content": "[{\"id\":\"tQaYEzcFWB\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Welcome to the Inventory Management workspace</span>\",\"col\":12}},{\"id\":\"yWTwHF-In_\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Items\",\"col\":4}},{\"id\":\"3yP55-vcvi\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Warehouse\",\"col\":4}},{\"id\":\"kxRe3jVxZA\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Current Stock\",\"col\":4}},{\"id\":\"kCflsiEpGj\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Stock Receipts\",\"col\":4}},{\"id\":\"AWSKSuXc4s\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Stock Issues\",\"col\":4}},{\"id\":\"NAHfa7C66y\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"New Item\",\"col\":3}},{\"id\":\"oKjC64u9RR\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"New Warehouse\",\"col\":3}},{\"id\":\"y-b2w7j43Z\",\"type\":\"card\",\"data\":{\"card_name\":\"Transactions\",\"col\":4}},{\"id\":\"douH2bSOXa\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"New Stock Transaction\",\"col\":3}},{\"id\":\"FQuJgA0hRM\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"New Stock Reconciliation\",\"col\":3}},{\"id\":\"xeIlOT7FKo\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Stock by Warehouse\",\"col\":12}},{\"id\":\"ZKssOyJIoN\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Stock Movement Over Time\",\"col\":12}},{\"id\":\"cYNlVocQLZ\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Item-wise Stock\",\"col\":12}}]",
  "creation": "2026-12-08 17:46:39.624099",
  "custom_blocks": [],
  "docstatus": 0,
@@ -27,44 +27,6 @@
  "label": "Inventory Management",
  "link_type": "DocType",
  "links": [
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Item",
-   "link_count": 1,
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Card Break"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Item",
-   "link_count": 0,
-   "link_to": "Item",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Warehouse",
-   "link_count": 1,
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Card Break"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Warehouse",
-   "link_count": 0,
-   "link_to": "Warehouse",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
   {
    "hidden": 0,
    "is_query_report": 0,
@@ -115,7 +77,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-12-08 20:26:55.451288",
+ "modified": "2026-12-09 15:35:04.893735",
  "modified_by": "Administrator",
  "module": "Inventory Management",
  "name": "Inventory Management",
@@ -150,6 +112,14 @@
   {
    "color": "Grey",
    "doc_view": "List",
+   "label": "New Stock Transaction",
+   "link_to": "Stock Transaction",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
    "label": "New Item",
    "link_to": "Item",
    "stats_filter": "[]",
@@ -158,8 +128,8 @@
   {
    "color": "Grey",
    "doc_view": "List",
-   "label": "New Stock Receipt",
-   "link_to": "Stock Receipt",
+   "label": "New Stock Reconciliation",
+   "link_to": "Stock Reconciliation",
    "stats_filter": "[]",
    "type": "DocType"
   },
@@ -168,22 +138,6 @@
    "doc_view": "List",
    "label": "New Warehouse",
    "link_to": "Warehouse",
-   "stats_filter": "[]",
-   "type": "DocType"
-  },
-  {
-   "color": "Grey",
-   "doc_view": "List",
-   "label": "New Stock Issue",
-   "link_to": "Stock Issue",
-   "stats_filter": "[]",
-   "type": "DocType"
-  },
-  {
-   "color": "Grey",
-   "doc_view": "List",
-   "label": "New Stock Transfer",
-   "link_to": "Stock Transfer",
    "stats_filter": "[]",
    "type": "DocType"
   }
